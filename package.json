@@ -17,6 +17,6 @@
     "esbuild@0.28.2": true
   },
   "devDependencies": {
-    "vite": "^8.3.6"
+    "vite": "^8.4.4"
   }
 }
